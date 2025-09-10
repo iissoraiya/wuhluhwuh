@@ -1,0 +1,16 @@
+#songlink {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    background-color: white;
+    border: 1px solid black;
+    padding: 5px;
+    text-align: left;
+    overflow: auto;
+}
+#playbutton {
+    float: left;
+}
+#wrap {
+    text-align: center;
+}
